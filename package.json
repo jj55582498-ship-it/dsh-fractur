@@ -1,0 +1,32 @@
+{
+  "name": "dsh-fractur",
+  "version": "1.0.0",
+  "description": "说话说一半模式：说话说一半，好难受——把玩家打出去的字随机挑位置一刀剪断发给 AI，后半截直接销毁。",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "presets",
+    "assets",
+    "locale",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": [
+        "./cordis.patch.yml",
+        "./presets/fractur.patch.yml"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=22.16.0"
+  }
+}

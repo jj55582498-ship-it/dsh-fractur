@@ -1,0 +1,7 @@
+# 说话说一半模式：宿主钩子按 preset `fractur` 认会话。
+- insert:
+    - id: dsh-fractur
+      name: dsh-fractur
+      config:
+        # 只认这个 preset 的会话
+        agentPreset: fractur
