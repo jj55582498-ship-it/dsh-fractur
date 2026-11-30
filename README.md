@@ -22,6 +22,7 @@
 ### 怎么装 & 怎么用？
 
 - **安装**：直接在 DSH 插件市场搜索 `dsh-fractur` 点击安装；
+- **npm 安装**：`npm install dsh-fractur`；
 - 或者把本页面的 GitHub 链接（`https://github.com/jj55582498-ship-it/dsh-fractur`）直接发给你的 DSH Agent，跟它说“帮我装一下这个插件”，它自己就会装好。
 - **用法**：新建会话时在模式列表里选 **说话说一半**，试着给它发一段完整的需求——欣赏你的话怎么被随机剪得七零八落。
 
